@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Troels | About Me</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0d0d0d;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Topmenu */
+nav {
+    background: #ffd700;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    color: black;
+    font-size: 1.8rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 3rem;
+    color: #ffd700;
+    text-shadow: 0 0 15px #ffd700;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-top: 15px;
+    color: #ccc;
+}
+
+/* Sektioner */
+.section {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+}
+
+.card {
+    background: #1a1a1a;
+    border: 2px solid #ffd700;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 25px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px #ffd700;
+}
+
+.card h3 {
+    color: #ffd700;
+    margin-bottom: 15px;
+}
+
+/* Knapper */
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #ffd700;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #333;
+    color: #888;
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+    <h1>Troels</h1>
+    <ul>
+        <li><a href="#about">Om Mig</a></li>
+        <li><a href="#interests">Interesser</a></li>
+        <li><a href="#contact">Kontakt</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <h2>Hej, jeg er Troels 👋</h2>
+    <p>Student • Teknologi • Webudvikling</p>
+</section>
+
+<div class="section">
+
+    <div class="card" id="about">
+        <h3>Om Mig</h3>
+        <p>
+            Jeg hedder Troels og er studerende.
+            Jeg interesserer mig for teknologi, programmering og
+            at lære nye færdigheder.
+        </p>
+    </div>
+
+    <div class="card" id="interests">
+        <h3>Mine Interesser</h3>
+        <p>
+            💻 Webudvikling<br>
+            🎮 Gaming<br>
+            📱 Teknologi<br>
+            🎵 Musik<br>
+            🚀 Nye projekter
+        </p>
+    </div>
+
+    <div class="card" id="contact">
+        <h3>Kontakt</h3>
+        <p>Du kan kontakte mig eller følge mine projekter online.</p>
+        <br>
+        <a class="btn" href="#">Kontakt mig</a>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Troels — Alle rettigheder forbeholdes
+</footer>
+
+</body>
+</html>
